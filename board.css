@@ -140,3 +140,9 @@ noscript{color:white;padding:25px 30px;background:#122038}
  .kind label span{font-size:.97rem}select{font-size:.88rem}body>footer{font-size:.79rem}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+#hint{font-size:.9rem;color:var(--gold);line-height:1.5;margin-top:12px}
+#privacy{line-height:1.53}
+#list .subject{display:block;color:var(--gold);font-weight:600;overflow-wrap:anywhere;margin-top:13px}
+#list .subject:hover,#back:hover{text-decoration:underline}
+body>footer{flex-wrap:wrap;row-gap:0}
