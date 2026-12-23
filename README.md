@@ -8,13 +8,13 @@ I imagined twelve islands in a circle at sea. In Leo, you can sit down at the pi
 
 做这个游戏，源于我的一个突发奇想。**如果把十二星宫变成可以住进去的房子，它们会长成什么样子？**
 
-于是，我在海上围了一圈小岛，给每个星座造了一座家。你可以去狮子宫弹一首钢琴曲，去双鱼宫画一幅油画、看一场电影，也可以在射手宫的后院种菜。天黑以后，记得抬头看看，每座岛的上空都有自己的星座。
+于是，我在海上围了一圈小岛，给每个星座造了一个家。你可以去狮子宫弹一首钢琴曲，去双鱼宫画一幅油画、看一场电影，也可以在射手宫的后院种菜。天黑以后，记得抬头看看，每座岛的上空都有自己的星座。
 
 ## Your first visit · 第一次来
 
-Select **Play**, pick a palace, and walk up to anything that catches your eye. Switch languages with **中文** or **EN**. The game remembers where you left off on this device. If it runs slowly, try **720p** under the display icon.
+Open the game in a browser that supports **WebGL 2**. Select **Play**, pick a palace, and walk up to anything that catches your eye. Switch languages with **中文** or **EN**. The game remembers where you left off on this device. If it runs slowly, try **720p** under the display icon.
 
-点 **Play**，选一座星宫开始探索。默认英文，点 **中文** 即可切换。游戏会在当前设备记住上次的位置。画面卡顿时，可以点显示器图标，把分辨率调到 **720p**。
+用支持 **WebGL 2** 的浏览器打开游戏，点 **Play**，选一座星宫开始探索。默认英文，点 **中文** 即可切换。游戏会在当前设备记住上次的位置。画面卡顿时，可以点显示器图标，把分辨率调到 **720p**。
 
 | Controls · 操作 | Action · 用途 |
 | --- | --- |
@@ -26,10 +26,6 @@ Select **Play**, pick a palace, and walk up to anything that catches your eye. S
 | ? | Help and player feedback · 帮助和反馈 |
 
 ## Play offline · 本地游玩
-
-Choose one ZIP. Both include all twelve palaces, twelve soundtracks and three short films. On phones, use [Play online](https://sglpoint.github.io/Zodiac-Sea/).
-
-两个压缩包任选一个，均含十二座星宫、十二首配乐和三部短片。手机建议直接[在线游玩](https://sglpoint.github.io/Zodiac-Sea/?lang=zh)。
 
 - **[Windows 10 / 11 x64](https://github.com/SGLpoint/Zodiac-Sea/releases/latest/download/Zodiac-Sea-Offline.zip)** — Extract the entire ZIP, keep the `Runtime` folder next to `Zodiac Sea.exe`, then run the EXE. Requires Microsoft Edge WebView2. This build is unsigned.  
   完整解压，保留旁边的 `Runtime` 文件夹，双击 `Zodiac Sea.exe`。需要 Microsoft Edge WebView2，当前版本未签名。
