@@ -5,6 +5,9 @@ body:
   - type: markdown
     attributes:
       value: |
+        **Already filled in?** Review your message and click **Create** at the bottom to publish.  
+        **内容已经填好？** 核对后滑到底部，点绿色 **Create** 即可发布。
+
         English or Chinese is welcome. Posts are public. Please keep personal details private.  
         中英文都可以。反馈会公开显示，请勿填写个人信息。
   - type: textarea
@@ -21,3 +24,8 @@ body:
     attributes:
       label: Palace, floor or activity · 星宫、楼层或玩法
       placeholder: Leo Palace, 1F, piano · 狮子宫一楼钢琴
+  - type: input
+    id: edition
+    attributes:
+      label: Game version · 使用的版本
+      placeholder: Web, Windows or Portable · 网页版、Windows 本地版或便携版
