@@ -12,9 +12,11 @@ I imagined twelve islands in a circle at sea. In Leo, you can sit down at the pi
 
 ## Your first visit · 第一次来
 
-Open the game in a browser that supports **WebGL 2**. Select **Play**, pick a palace, and walk up to anything that catches your eye. Switch languages with **中文** or **EN**. The game remembers where you left off on this device. If it runs slowly, try **720p** under the display icon.
+For smoother gameplay on Windows, we recommend [downloading the Windows version](https://github.com/SGLpoint/Zodiac-Sea/releases/latest/download/Zodiac-Sea-Offline.zip).  
+To play online, open the game in a browser that supports **WebGL 2**. Select **Play**, pick a palace, and walk up to anything that catches your eye. Switch languages with **中文** or **EN**. The game remembers where you left off on this device. If it runs slowly, try **720p** under the display icon.
 
-用支持 **WebGL 2** 的浏览器打开游戏，点 **Play**，选一座星宫开始探索。默认英文，点 **中文** 即可切换。游戏会在当前设备记住上次的位置。画面卡顿时，可以点显示器图标，把分辨率调到 **720p**。
+为了获得更流畅的游戏体验，建议 Windows 玩家[下载本机版](https://github.com/SGLpoint/Zodiac-Sea/releases/latest/download/Zodiac-Sea-Offline.zip)。  
+在线游玩时，用支持 **WebGL 2** 的浏览器打开游戏，点 **Play**，选一座星宫开始探索。默认英文，点 **中文** 即可切换。游戏会在当前设备记住上次的位置。画面卡顿时，可以点显示器图标，把分辨率调到 **720p**。
 
 | Controls · 操作 | Action · 用途 |
 | --- | --- |
@@ -34,14 +36,15 @@ Open the game in a browser that supports **WebGL 2**. Select **Play**, pick a pa
 
 ## Feedback · 玩家反馈
 
-### English
+Open **? → Player feedback** in the game or visit the [feedback board](https://sglpoint.github.io/Zodiac-Sea/feedback/?lang=en).  
+Choose **Idea** or **Bug**, write your message and click **Continue to GitHub**.  
+Sign in if prompted, review your message and click **Create**.  
+Or you can leave your feedback here: [GitHub Issue Report](https://github.com/SGLpoint/Zodiac-Sea/issues/new/choose)
 
-1. Open **? → Player feedback** in the game or go to the [feedback board](https://sglpoint.github.io/Zodiac-Sea/feedback/). Choose **Idea** or **Bug** and write your message.
-2. Click **Continue to GitHub**. Sign in with your GitHub account if asked.
-3. Check the prefilled form and click **Create** at the bottom. Your post will appear in [public GitHub Issues](https://github.com/SGLpoint/Zodiac-Sea/issues) under your username. Leave out personal details.
+在游戏里点 **问号 → 玩家反馈**，或打开[中文反馈页](https://sglpoint.github.io/Zodiac-Sea/feedback/?lang=zh)。  
+选「建议」或「问题」，写下想说的话，点 **前往 GitHub**。  
+按提示登录，核对内容后点 **Create** 发布。  
+你也可以直接在 [GitHub Issue Report](https://github.com/SGLpoint/Zodiac-Sea/issues/new/choose) 留言。
 
-### 中文
-
-1. 在游戏里点 **问号 → 玩家反馈**，或打开[中文反馈页](https://sglpoint.github.io/Zodiac-Sea/feedback/?lang=zh)，选择「建议」或「问题」，写下内容。
-2. 点 **前往 GitHub**，按提示登录自己的 GitHub 账号。
-3. 核对自动填好的内容，滑到页面底部，点绿色 **Create**。留言会以你的用户名公开发布在 [GitHub Issues](https://github.com/SGLpoint/Zodiac-Sea/issues)。请勿填写个人信息。
+Feedback is public. Please leave out personal details.  
+留言会公开显示，请勿填写个人信息。
