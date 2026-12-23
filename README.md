@@ -1,21 +1,19 @@
 # Zodiac Sea · 十二星宫
 
-**[Report a bug · 报告问题](https://github.com/SGLpoint/Zodiac-Sea-Feedback/issues/new?template=01-bug.yml)**　｜　**[Share feedback or an idea · 体验与建议](https://github.com/SGLpoint/Zodiac-Sea-Feedback/issues/new?template=02-feedback.yml)**
+**[Open the player feedback board](https://sglpoint.github.io/Zodiac-Sea-Feedback/)**　·　**[打开中文留言板](https://sglpoint.github.io/Zodiac-Sea-Feedback/?lang=zh)**
 
-[Browse player feedback · 查看玩家反馈](https://github.com/SGLpoint/Zodiac-Sea-Feedback/issues)
+Share an idea or report a bug on the public board. You can read and post without signing in. Use the browser you posted from to withdraw a message. If you clear this site’s data, the browser will lose that option. The developer can reply, edit or remove posts. Please leave out personal information.
 
-## English
+留言板支持中文和英文，无需注册即可公开提建议或报告问题。用发帖时的浏览器可以撤回自己的留言。清除本站数据会丢失撤回凭证。开发者可以回复、编辑或撤下留言。请勿填写个人信息。
 
-Which palace did you visit? What worked well, or where did you get stuck? A short description in English or Chinese is enough. If you found a bug, tell us what you did just before it happened.
+**[Developer dashboard · 开发者管理](https://zodiac-sea-feedback.shadynova65536.chatgpt.site/manage)**　·　Owner access only / 仅限开发者
 
-If someone already reported the same thing, add a detail or a 👍 to their issue. You can read reports without an account. Sign in to GitHub to post.
+## GitHub Issues
 
-**Reports are public.** Please crop out personal details from screenshots and keep passwords, contact information and save files private.
+If you prefer GitHub, use the separate issue tracker below. Posting there requires a GitHub account. Please remove any private details from screenshots.
 
-## 中文
+习惯使用 GitHub 的玩家也可以在下方单独提交 Issue。提交需要登录 GitHub。请先遮挡截图中的个人信息。
 
-你去了哪座星宫？喜欢哪个细节，或在哪里遇到了困难？中文和英文都可以。如果遇到问题，请写下出问题前做了什么。
-
-如果已经有相同的反馈，可以在原帖补充细节或点个 👍。无需登录即可浏览，发帖或回复需要登录 GitHub。
-
-**反馈会公开显示。** 截图请先遮挡个人信息。请勿上传密码、联系方式或游戏存档。
+- [Report a bug · 报告问题](https://github.com/SGLpoint/Zodiac-Sea-Feedback/issues/new?template=01-bug.yml)
+- [Share an idea · 提出建议](https://github.com/SGLpoint/Zodiac-Sea-Feedback/issues/new?template=02-feedback.yml)
+- [Browse GitHub Issues · 查看 GitHub 上的反馈](https://github.com/SGLpoint/Zodiac-Sea-Feedback/issues)
